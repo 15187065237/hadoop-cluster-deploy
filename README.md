@@ -1,2 +1,1 @@
-# hadoop-cluster-deploy
-hadoop 伪分布式与完全分布式集群搭建与运维实操文档
+# Hadoop 大数据平台搭建与运维<br/><br/>本仓库记录了 Hadoop 伪分布式与完全分布式集群的完整搭建过程，包含 193 张实操截图与 4 万字步骤文档。<br/><br/>## 内容覆盖<br/>- Hadoop 伪分布式环境搭建（SSH免密、环境变量、核心配置文件）<br/>- Hadoop 完全分布式集群部署（master + node1 + node2 三节点）<br/>- HDFS 基本命令操作（文件上传/删除/创建、WordCount 实验）<br/>- Eclipse + Maven 集成 Hadoop 开发（Java API 操作 HDFS）<br/>- HDFS 集群生产级配置优化（20+ 项调优参数）<br/><br/>## 技术栈<br/>Hadoop 3.x / HDFS / YARN / MapReduce / Hive / Java / Maven / Linux<br/><br/>## 文档<br/>完整的搭建步骤文档见 `Hadoop文档v2.2.0.docx`
